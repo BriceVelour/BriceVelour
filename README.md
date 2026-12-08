@@ -9,3 +9,6 @@
   <a href="https://github.com/BriceVelour/cegep-travaux"><img src="nuee-carte-cegep.svg" width="49%" alt="03. CÉGEP. Mes travaux de cours depuis 2024. Public."></a>
   <a href="https://discord.com/users/1411454502107611216"><img src="nuee-carte-discord.svg" width="49%" alt="04. DISCORD. Envie de discuter ? Écris-moi sur Discord : @bricevelour"></a>
 </p>
+<p align="center">
+  <a href="https://bricevelour.github.io/prior/"><img src="nuee-carte-prior.svg" width="100%" alt="05. PRIOR. Le tour de l'auto en 8 photos. iPhone, bientôt."></a>
+</p>
