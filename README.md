@@ -1,8 +1,5 @@
 <p align="center">
-  <img src="nuee-titre.svg" width="100%" alt="Je construis en apprenant. Mes outils : Claude, GitHub, TradingView, Blender, Obsidian, Three.js, VS Code, IntelliJ, Xcode, Swift, Node.js, Python.">
-</p>
-<p align="center">
-  <img src="nuee-apropos.svg" width="100%" alt="Créateur de SaaS : applis iPhone et web. Investisseur : marchés, long terme. Développeur : logiciel et IA, en formation.">
+  <img src="nuee-titre.svg" width="100%" alt="Je construis en apprenant. Mes outils : Claude, GitHub, TradingView, Blender, Obsidian, Three.js, VS Code, IntelliJ, Xcode, Swift, Node.js, Python. Créateur de SaaS : applis iPhone et web. Investisseur : marchés, long terme. Développeur : logiciel et IA, en formation.">
 </p>
 <p align="center">
   <img src="nuee-carte-reiza.svg" width="49%" alt="01. REIZA. Une IA, bâtie avec Claude. Privé.">
