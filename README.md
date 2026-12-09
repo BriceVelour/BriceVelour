@@ -2,6 +2,9 @@
   <img src="nuee-titre.svg" width="100%" alt="Je construis en apprenant. Mes outils : Claude, GitHub, TradingView, Blender, Obsidian, Three.js, VS Code, IntelliJ, Xcode, Swift, Node.js, Python.">
 </p>
 <p align="center">
+  <img src="nuee-apropos.svg" width="100%" alt="À propos. Développeur logiciel et IA en formation. Créateur de SaaS, investisseur. Made in Canada.">
+</p>
+<p align="center">
   <img src="nuee-carte-reiza.svg" width="49%" alt="01. REIZA. Une IA, bâtie avec Claude. Privé.">
   <img src="nuee-carte-velour.svg" width="49%" alt="02. VELOUR. Étude des marchés, en privé. Privé.">
 </p>
