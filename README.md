@@ -10,5 +10,5 @@
   <a href="https://discord.com/users/1411454502107611216"><img src="nuee-carte-discord.svg?v=1208" width="49%" alt="04. DISCORD. Envie de discuter ? Écris-moi sur Discord : @bricevelour"></a>
 </p>
 <p align="center">
-  <a href="https://bricevelour.github.io/prior/"><img src="nuee-carte-prior.svg?v=1208" width="100%" alt="05. PRIOR. Le tour de l'auto en 8 photos. iPhone, bientôt."></a>
+  <a href="https://priorapp.app"><img src="nuee-carte-prior.svg?v=1208" width="100%" alt="05. PRIOR. Le tour de l'auto en 8 photos. iPhone, bientôt."></a>
 </p>
