@@ -2,7 +2,7 @@
   <img src="nuee-titre.svg?v=1208" width="100%" alt="Je construis en apprenant. Mes outils : Claude, GitHub, TradingView, Blender, Obsidian, Three.js, VS Code, IntelliJ, Xcode, Swift, Node.js, Python. Créateur de SaaS : applis iPhone et web. Investisseur : marchés, long terme. Développeur : logiciel et IA, en formation.">
 </p>
 <p align="center">
-  <img src="nuee-carte-reiza.svg?v=1208" width="49%" alt="01. REIZA. Une IA, bâtie avec Claude. Privé.">
+  <img src="nuee-carte-reiza.svg?v=1217" width="49%" alt="01. REIZA. Une IA multi-agents, bâtie avec Claude. Privé.">
   <img src="nuee-carte-velour.svg?v=1208" width="49%" alt="02. VELOUR. Étude des marchés, en privé. Privé.">
 </p>
 <p align="center">
